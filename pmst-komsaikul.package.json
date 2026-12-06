@@ -1,6 +1,7 @@
 {
   "name": "pmst-komsaikul",
   "title": "PMST-KomSaikul: Person Marking in Saikul Kom (South-Central Trans-Himalayan)",
+  "homepage": "https://github.com/isw-unibe-ch/PMST-KomSaikul",
   "profile": "data-package",
   "licenses": [
     {
@@ -19,6 +20,12 @@
     {
       "roles": "dataCurator",
       "title": "Susie Kanshouwa",
+      "path": "https://orcid.org/0009-0008-8170-7943",
+      "organization": "University of Bern"
+    },
+    {
+      "roles": "dataCurator",
+      "title": "Antonia Pauly",
       "organization": "University of Bern"
     },
     {
@@ -35,7 +42,7 @@
     }
   ],
   "keywords": [
-    "kom",
+    "Kom",
     "paradigms",
     "person marking",
     "paralex"
@@ -264,22 +271,12 @@
             "rdfProperty": "https://www.paralex-standard.org/paralex_ontology.xml#analysed_phon_form"
           },
           {
-            "name": "epistemic_tag",
-            "type": "string",
-            "title": "Tags for epistemic status",
-            "description": "Identifies sets of forms with the same epistemic status.",
-            "constraints": {
-              "pattern": "(generated|elicited)(\\|(generated|elicited))*"
-            },
-            "rdfProperty": "https://www.paralex-standard.org/paralex_ontology.xml#epistemic_tag"
-          },
-          {
             "name": "variants_tag",
             "type": "string",
             "title": "Tags for form variants",
             "description": "Identifies sets of forms used by specific groups of speakers. Eg. dialectal variants.",
             "constraints": {
-              "pattern": "(sociolect_var|dialect_var|unspecified|informal|formal)(\\|(sociolect_var|dialect_var|unspecified|informal|formal))*"
+              "pattern": "(sociolect_var|dialect_var|unspecified|informal)(\\|(sociolect_var|dialect_var|unspecified|informal))*"
             },
             "rdfProperty": "https://www.paralex-standard.org/paralex_ontology.xml#variants_tag"
           },
@@ -299,7 +296,7 @@
             "title": "Tags for overabundant forms",
             "description": "Identifies sets of overabundant forms. For example, overabundant forms across lexemes might belong to a series of regular and irregular forms, or a series of short and long forms, etc.",
             "constraints": {
-              "pattern": "(optional_future|optional_plural)(\\|(optional_future|optional_plural))*"
+              "pattern": "(optional_plural)(\\|(optional_plural))*"
             },
             "rdfProperty": "https://www.paralex-standard.org/paralex_ontology.xml#overabundance_tag"
           },
@@ -914,7 +911,7 @@
       "scheme": "file",
       "format": "md",
       "mediatype": "text/markdown",
-      "encoding": "utf-8-sig"
+      "encoding": "utf-8"
     },
     {
       "name": "readme",
@@ -936,5 +933,5 @@
     "pronoun",
     "verb"
   ],
-  "paralex-version": "2.3.2"
+  "paralex-version": "2.3.3"
 }

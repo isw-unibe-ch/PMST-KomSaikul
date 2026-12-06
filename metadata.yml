@@ -118,7 +118,7 @@ files:
 version: "1.2.0"
 id: http://dx.doi.org/zenodo.17779055.<DOI>
 keywords:
-- kom
+- Kom
 - paradigms
 - person marking
 - paralex
@@ -127,6 +127,10 @@ keywords:
 contributors:
 - roles: "dataCurator"
   title: "Susie Kanshouwa"
+  path: "https://orcid.org/0009-0008-8170-7943"
+  organization: "University of Bern"
+- roles: "dataCurator"
+  title: "Antonia Pauly"
   #path: "https://orcid.org/<ORCID>"
   organization: "University of Bern"
 - roles: "author"

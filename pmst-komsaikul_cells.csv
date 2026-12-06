@@ -132,6 +132,7 @@ cell_id,POS,label,language_id
 3.pl.nfut.neg,verb,3PL.NFUT.NEG,komsaikul
 3.sg.1.pl.excl.fut.aff,verb,3SG>1PL.EXCL.FUT.AFF,komsaikul
 3.sg.1.pl.excl.fut.neg,verb,3SG>1PL.EXCL.FUT.NEG,komsaikul
+3.sg.1.pl.excl.nfut.aff,verb,3SG>1PL.EXCL.NFUT.AFF,komsaikul
 3.sg.1.pl.excl.nfut.neg,verb,3SG>1PL.EXCL.NFUT.NEG,komsaikul
 3.sg.1.pl.incl.fut.aff,verb,3SG>1PL.INCL.FUT.AFF,komsaikul
 3.sg.1.pl.incl.fut.neg,verb,3SG>1PL.INCL.FUT.NEG,komsaikul
